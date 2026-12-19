@@ -4,9 +4,10 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Sarah Kim | Personal Website</title>
-
+        <link rel = "stylesheet" href = "styles.css">
     </head>
     <body>
+
         <nav class="navbar">
             <a href="#about">About</a>
             <a href="#experiences">Experiences</a>
@@ -17,42 +18,59 @@
 
         <section id = "about">
             <h1>Sarah Kim</h1>
+            <h2>Math-CS student at UC San Diego</h2>
             <p>
-                I'm Sarah, a second year Math-CS student at UC San Diego <br>
-                interested in how software shapes peoples' everyday lives <br>
-                and the intersection of engineering, mathematics, and product design <br>
+                I'm interested in how software shapes peoples' everyday lives <br>
+                and in the space where engineering, mathematics, and product design meet<br>
             </p>
+            <a class="button" href="SarahKimResume.pdf" target="_blank">Download Resume</a>
         </section>
 
         <section id = "experiences">
             <h2>Experience</h2>
             <div class = "experience_desc">
+                <h4>April 2026 - Present</h4>
                 <h3>Undergraduate Researcher</h3>
                 <h4>Boolean Lab @ UC San Diego</h4>
-                <p>
-                    Study Boolean algorithms for mRNA gene-expression analysis <br>
-                    Format public data into expression files using NumPy and pandas, <br>
-                    supporting ongoing research</p>
+                <ul>
+                    <li>
+                        Study Boolean algorithms for mRNA gene-expression analysis
+                    </li>
+                    <li>
+                        Format public data into expression files using NumPy and pandas, <br>
+                        supporting ongoing research
+                    </li>
+                </ul>
             </div>
             <div class = "experience_desc">
+                <h4>June 2026 - Present</h4>
                 <h3>Vice President Finance</h3>
                 <h4>Women in Computing @ UC San Diego</h4>
-                <p>
-                    Manage funding requests and reimbursements for a 150+ member <br>
-                    organization supporting the execution of 100+ technical events
-                </p>
+                <ul>
+                    <li>
+                        Manage funding requests and reimbursements for a 150+ member <br> organization
+                    </li>
+                    <li> Support the execution of 100+ technical events </li>
+                </ul>
+    
+                
             </div>
         </section>
         
         <section id = "projects">
             <h2> Projects</h2>
             <div class = "project_desc">
-                <h3>SVEIR COVID-19 Epidemic Model | Python, Matplotlib, pandas</h3>
-                <p> Designed a compartment-based epidemiological model (Susceptible-Vaccinated-Exposed-Infected-Recovered) <br>
-                    to simulate the spread of COVID-19 and evaluate vaccination strategies <br>
-                    Calibrated model parameters using literature-derived values and a real-world CSV dataset <br>
-                    then visualized infection/vaccination curves with Matplotlib to compare outbreak scenarios
-                </p>
+                <h3>SVEIR COVID-19 Epidemic Model</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Matplotlib</li>
+                    <li>pandas</li>
+                </ul>
+                <ul> 
+                    <li> Designed a compartment-based epidemiological model to simulate the spread of COVID-19 <br> and evaluate vaccination strategies </li>
+                    <li> Calibrated model parameters using literature-derived values and a real-world CSV dataset </li>
+                    <li> Visualized infection/vaccination curves with Matplotlib to compare outbreak scenarios </li>
+                </ul>
             </div>
 
         </section>
@@ -88,8 +106,16 @@
 
         <section id ="contact">
             <h2>Contact</h2>
-            <!-- todo -->
+            <p>
+                I'm always happy to chat about research, internships, or projects <br>
+                <a href = "mailto:sak084@ucsd.edu">sak084@ucsd.edu</a>
+            </p>
+            <a class="button" href="https://github.com/sak084" target="_blank">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/sarahkim29/" target="_blank">LinkedIn</a>
         </section>
+        <footer>
+            <p>Sarah Kim · Built with HTML and CSS</p>
+        </footer>
         
     </body>
 </html>
