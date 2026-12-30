@@ -93,6 +93,18 @@ h1, h2 {
     font-weight: 200;
     font-size: 20px;
 }
+
+.button {
+    display: inline-block;
+    padding: 14px 24px;
+    margin-top: 20px;
+    background-color: #6F6A38;
+    color: #f6f0ea;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 999px;
+    transform: translateY(-10px);
+}
 .profile_pic {
     width: 300px;
     height: 300px;
@@ -113,10 +125,10 @@ h1, h2 {
     transform: translateY(100px);
 }
 #experiences h2 {
-    display: grid;
+    text-align: center;
 }
 
-.experience_list {
+.experience_list { 
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
@@ -139,23 +151,25 @@ h1, h2 {
     padding: 1.7rem;
 }
 
-.experience_desc h3 {
+.experience_desc h3, .project_desc h3 {
     margin: 0.5rem 0 0.25rem;
     font-size: 1.4rem;
 }
 
-.experience_desc h4 {
+.experience_desc h4, .project_desc ul{
     margin: 0;
-    font-size: 0.95rem;
     font-weight: 400;
+}
+
+.location {
+    font-style: italic;
 }
 
 .experience_desc .location {
     font-style: italic;
     color: #6f6a3f; /* your olive */
 }
-
-.experience_desc ul {
+ .experience_desc ul {
     margin: 1rem 0 0;
     padding-left: 1.2rem;
     line-height: 1.6;
@@ -170,18 +184,63 @@ h1, h2 {
     font-size: 30px;
 }
 
-.button {
+#projects .section_title {
+    transform: translateY(30px);
+}
+
+.project_skills li {
     display: inline-block;
     padding: 14px 24px;
     margin-top: 20px;
-    background-color: #6F6A38;
-    color: #f6f0ea;
+    background-color: #E3D9E6;
     font-size: 16px;
     text-decoration: none;
     border-radius: 999px;
     transform: translateY(-10px);
 }
 
-.location {
-    font-style: italic;
+.project_desc ul, .project_desc {
+    margin: 1rem 0 0;
+    padding-left: 2rem;
+    line-height: 1.6;
+}
+
+.project_desc {
+    display: flex;
+    flex-direction: column; 
+    /* allows boxes to grow and shrink (side by side) */
+    flex: 1 1 320px;
+
+    /* for the ivory boxes around the project items*/
+    background: #FFFAF6;
+    border-radius: 16px;
+    color: #3b3824;
+    border-width: 10px; /* border width must go with the radius/color */
+    padding: 1.7rem;
+    text-align: left;
+
+    max-width: 750px;
+    margin: 2.5rem auto;
+    box-sizing: border-box;
+
+}
+
+.project_desc ul {
+    margin: 1rem 0 0;
+    padding-left: 1.5rem;
+    line-height: 1.6;
+}
+
+.project_desc li + li + li{ /* spacing between list items */
+    margin-top: 0.5rem;
+}
+
+/* lines the pills up with your title */
+.project_desc ul.project_skills,
+.project_desc .project_skills ul {
+    padding-left: 0;
+}
+
+#projects {
+    margin-top: 90px;
 }
