@@ -244,3 +244,45 @@ h1, h2 {
 #projects {
     margin-top: 90px;
 }
+
+#skills {
+    transform: translateY(150px);
+}
+
+.skills_container {
+    display: flex;
+    justify-content: center; /* centers horizontally, when display: flex is used */
+    flex-wrap: wrap; 
+    gap: 3rem; 
+}
+
+.skills_group {
+    background: #FFFAF6; 
+    border-radius: 16px;  /*rounded corners*/
+    padding: 1rem;
+}
+
+#skills h3 {
+    text-align: center;
+    font-family: 'Fraunces', sans-serif;
+    font-size: 1.4rem;
+}
+#skills li {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #F6EFEA;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 999px;
+    transform: translateY(-10px);
+}
+
+.skills_list {
+    list-style: none;  /* removes bullets */
+    padding: 0;        /* removes the default indent */
+}
+
+#contact, footer{
+    transform: translateY(220px);
+}
