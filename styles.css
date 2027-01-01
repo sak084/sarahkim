@@ -246,7 +246,7 @@ h1, h2 {
 }
 
 #skills {
-    transform: translateY(150px);
+    transform: translateY(160px);
 }
 
 .skills_container {
@@ -299,5 +299,16 @@ h1, h2 {
     display:flex;
     gap: 20px;
     justify-content: center;
+}
+
+#contact {
+    padding: 2rem;
+}
+
+footer {
+    background: #F4EFEB; 
+    margin: 0;
+    padding: 3rem;
+    text-align: center;
 }
 
