@@ -283,6 +283,21 @@ h1, h2 {
     padding: 0;        /* removes the default indent */
 }
 
-#contact, footer{
-    transform: translateY(220px);
+#contact, footer {
+    transform: translateY(250px);
+    background-color: #ECD6D6;
+    text-align: center;
 }
+
+#contact .clear-button {
+    background-color: transparent;
+    color: #3b3820;
+    outline: 1px solid #3b3820;
+}
+
+.contact-buttons {
+    display:flex;
+    gap: 20px;
+    justify-content: center;
+}
+
